@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net" modified="2026-12-11T10:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="devops-workflow" name="DevOps Workflow">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="DevOps Workflow" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#142B49;strokeColor=#142B49;fontColor=#FFFFFF;fontSize=28;fontStyle=1;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="560" y="35" width="480" height="70" as="geometry"/>
+        </mxCell>
+        <mxCell id="s1" value="&lt;b&gt;Source&lt;/b&gt;&lt;br&gt;Code" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F1FC;strokeColor=#4A91C8;strokeWidth=2;fontColor=#142B49;fontSize=18;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="35" y="220" width="185" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="s2" value="&lt;b&gt;Git /&lt;/b&gt;&lt;br&gt;GitHub" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E2F5F4;strokeColor=#269F9B;strokeWidth=2;fontColor=#123B48;fontSize=18;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="255" y="220" width="185" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="s3" value="&lt;b&gt;CI:&lt;/b&gt;&lt;br&gt;Integrate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F1FC;strokeColor=#4A91C8;strokeWidth=2;fontColor=#142B49;fontSize=18;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="475" y="220" width="185" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="s4" value="&lt;b&gt;Build &amp;amp;&lt;/b&gt;&lt;br&gt;Test" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E2F5F4;strokeColor=#269F9B;strokeWidth=2;fontColor=#123B48;fontSize=18;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="695" y="220" width="185" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="s5" value="Package" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F1FC;strokeColor=#4A91C8;strokeWidth=2;fontColor=#142B49;fontSize=18;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="915" y="220" width="185" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="s6" value="&lt;b&gt;CD:&lt;/b&gt;&lt;br&gt;Release" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E2F5F4;strokeColor=#269F9B;strokeWidth=2;fontColor=#123B48;fontSize=18;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1135" y="220" width="185" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="s7" value="Production" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E5F1FC;strokeColor=#4A91C8;strokeWidth=2;fontColor=#142B49;fontSize=18;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1355" y="220" width="185" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" style="endArrow=block;html=1;rounded=0;strokeColor=#347DA8;strokeWidth=2;" edge="1" parent="1" source="s1" target="s2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="endArrow=block;html=1;rounded=0;strokeColor=#347DA8;strokeWidth=2;" edge="1" parent="1" source="s2" target="s3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="endArrow=block;html=1;rounded=0;strokeColor=#347DA8;strokeWidth=2;" edge="1" parent="1" source="s3" target="s4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="endArrow=block;html=1;rounded=0;strokeColor=#347DA8;strokeWidth=2;" edge="1" parent="1" source="s4" target="s5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" style="endArrow=block;html=1;rounded=0;strokeColor=#347DA8;strokeWidth=2;" edge="1" parent="1" source="s5" target="s6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" style="endArrow=block;html=1;rounded=0;strokeColor=#347DA8;strokeWidth=2;" edge="1" parent="1" source="s6" target="s7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="ci" value="&lt;b&gt;Continuous Integration (CI)&lt;/b&gt;&lt;br&gt;&lt;br&gt;Frequently integrate code changes and automatically build/test them." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F6FF;strokeColor=#4A91C8;strokeWidth=2;fontColor=#142B49;fontSize=17;align=left;spacing=18;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="70" y="465" width="690" height="190" as="geometry"/>
+        </mxCell>
+        <mxCell id="cd" value="&lt;b&gt;Continuous Delivery vs Deployment&lt;/b&gt;&lt;br&gt;&lt;br&gt;Delivery keeps a release ready for deployment. Deployment automatically releases validated changes to production." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F7F5;strokeColor=#269F9B;strokeWidth=2;fontColor=#123B48;fontSize=17;align=left;spacing=18;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="820" y="465" width="690" height="190" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
